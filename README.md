@@ -11,10 +11,10 @@ Open-source contributor & developer focused on **AI agent tooling**, **CLI & loc
 <!-- SELECTED_WORK:START -->
 - **[d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge)** — 14 merged PRs across proxy routing, session/process cleanup, `doctor`/`stats` CLI commands, and usage tracking
 - **[esploro-group/regulus](https://github.com/esploro-group/regulus)** — 13 merged PRs hardening Java 21 / Python SDK validation, policy parsing, and CLI security boundaries
-- **[newoxanamerym/GoVex](https://github.com/newoxanamerym/GoVex)** — 5 merged PRs (GoVex is an experimental, Go-first full-stack web UI framework powered by Vex, a custom...)
+- **[newoxanamerym/GoVex](https://github.com/newoxanamerym/GoVex)** — 8 merged PRs (GoVex is an experimental, Go-first full-stack web UI framework powered by Vex, a custom...)
+- **[NitpickCode/Nitpick](https://github.com/NitpickCode/Nitpick)** — 3 merged PRs (Free, open-source AI code reviewer that catches real bugs and security leaks—with zero...)
 - **[sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC)** — 3 merged PRs (Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph...)
-- **[OmarH-creator/ShareClean](https://github.com/OmarH-creator/ShareClean)** — 3 merged PRs (Local-first Python CLI for safer log sharing: redact secrets, tokens, emails, and local...)
-- **Other OSS contributions** — 24 merged PRs across [7-Blocks/BluePrint](https://github.com/7-Blocks/BluePrint), [glincker/git-incognito](https://github.com/glincker/git-incognito), [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive), and 13 more repositories
+- **Other OSS contributions** — 28 merged PRs across [OmarH-creator/ShareClean](https://github.com/OmarH-creator/ShareClean), [7-Blocks/BluePrint](https://github.com/7-Blocks/BluePrint), [glincker/git-incognito](https://github.com/glincker/git-incognito), and 16 more repositories
 <!-- SELECTED_WORK:END -->
 
 #### Reach Out
