@@ -14,7 +14,7 @@ Open-source contributor & developer focused on **AI agent tooling**, **CLI & loc
 - **[govex-go/govex](https://github.com/govex-go/govex)** — 9 merged PRs (GoVex is an experimental, Go-first full-stack web UI framework powered by Vex, a custom...)
 - **[sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC)** — 4 merged PRs (Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph...)
 - **[NitpickCode/Nitpick](https://github.com/NitpickCode/Nitpick)** — 3 merged PRs (Free, open-source AI code reviewer that catches real bugs and security leaks—with zero...)
-- **Other OSS contributions** — 32 merged PRs across [OmarH-creator/ShareClean](https://github.com/OmarH-creator/ShareClean), [7-Blocks/BluePrint](https://github.com/7-Blocks/BluePrint), [glincker/git-incognito](https://github.com/glincker/git-incognito), and 20 more repositories
+- **Other OSS contributions** — 33 merged PRs across [OmarH-creator/ShareClean](https://github.com/OmarH-creator/ShareClean), [7-Blocks/BluePrint](https://github.com/7-Blocks/BluePrint), [glincker/git-incognito](https://github.com/glincker/git-incognito), and 21 more repositories
 <!-- SELECTED_WORK:END -->
 
 #### Reach Out
